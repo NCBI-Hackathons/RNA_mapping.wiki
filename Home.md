@@ -1,1 +1,1 @@
-Welcome to the ngs_education_hackathon_v002 wiki!
+Welcome to the educational RNA-seq wiki!
