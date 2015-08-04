@@ -1,2 +1,0 @@
-sidebar1
-sidebar2
