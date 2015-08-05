@@ -1,3 +1,4 @@
+- Explain SAM/BAM file format
 - Align using provided genome annotation (e.g. hisat -G)
 - Speed up STAR by subsetting reads / building index to entire genome?
 - Generalize to paired-end reads
