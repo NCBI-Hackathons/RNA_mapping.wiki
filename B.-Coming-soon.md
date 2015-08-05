@@ -1,0 +1,9 @@
+- Align using provided genome annotation (e.g. hisat -G)
+- Speed up STAR by subsetting reads / building index to entire genome?
+- Generalize to paired-end reads
+- Minimize costs (smaller hard drive ~250 GB?, lower CPU/memory count)
+- Generalize to Google Cloud / Microsoft Azure
+- bamDiff
+    - output management (stdout/stderr/files)
+    - annotate regions
+    - graphical summary
