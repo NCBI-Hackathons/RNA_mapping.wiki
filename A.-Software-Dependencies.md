@@ -7,6 +7,7 @@ Tested on:
     - STAR 2.4.0j
     - blast+ 2.2.32
     - samtools 0.1.19-44428cd
+    - fastq-dump 2.5.2
 - R 3.2.1
     - Bioconductor 3.1
     - [csaw 1.2.1](http://bioconductor.org/packages/release/bioc/html/csaw.html)
