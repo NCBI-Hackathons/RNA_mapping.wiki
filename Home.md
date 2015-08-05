@@ -11,3 +11,11 @@
 Please click "[1. Goals and Audience](https://github.com/DCGenomics/ngs_education_hackathon_v002/wiki/1.-Goals-and-Audience)" in the right handle table of contents
 
 ![](https://github.com/DCGenomics/ngs_education_hackathon_v002/blob/master/images/right-arrow.png)
+
+#### Contributors
+
+- Elizabeth Baskin
+- Peter DeFord
+- Allison Dennis
+- Ian Misner
+- Frederick J Tan
