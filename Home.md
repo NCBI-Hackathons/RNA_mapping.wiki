@@ -8,6 +8,6 @@
 
 ####      Then this is the tutorial for you!
 
-Please click on "1. Goals and Audience" on the right handle table of contents
+Please click "[1. Goals and Audience](https://github.com/DCGenomics/ngs_education_hackathon_v002/wiki/1.-Goals-and-Audience)" in the right handle table of contents
 
 ![](https://github.com/DCGenomics/ngs_education_hackathon_v002/blob/master/images/right-arrow.png)
