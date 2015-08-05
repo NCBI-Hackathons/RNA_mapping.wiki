@@ -7,3 +7,4 @@
     - output management (stdout/stderr/files)
     - annotate regions
     - graphical summary
+    - speed up!!!
