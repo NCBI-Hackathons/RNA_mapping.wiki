@@ -1,6 +1,6 @@
 ![](https://github.com/AFDennis/RNAseqEducationalEnvironment/blob/master/Desktop/RNAmappermatchup.png?raw=true)
 
-# Welcome to the educational RNA-seq wiki! 
+### Welcome to the educational RNA-seq wiki! 
 
 * Do you want to learn how to align RNA-sequences to a reference genome? 
 
@@ -8,7 +8,7 @@
 
 * Do you want to compare how popular mapping algorithms perform on your data?
 
-## Then this is the tutorial for you!
+####      Then this is the tutorial for you!
 
 
 
