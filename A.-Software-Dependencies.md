@@ -5,7 +5,7 @@ Tested on:
     - BWA 0.7.12-r1039
     - HISAT 0.1.6-beta
     - STAR 2.4.0j
-    - Blastmapper 2.2.32+
+    - blast+ 2.2.32
     - samtools 0.1.19-44428cd
 - R 3.2.1
     - Bioconductor 3.1
