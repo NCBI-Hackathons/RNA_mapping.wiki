@@ -8,3 +8,4 @@
     - annotate regions
     - graphical summary
     - speed up!!!
+- Following bamDiff output, talk about differences in aligners?
