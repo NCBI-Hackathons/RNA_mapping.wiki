@@ -1,4 +1,4 @@
-![](https://github.com/DCGenomics/ngs_education_hackathon_v002/blob/master/images/RNAmappermatchup.png)
+![](https://github.com/NCBI-Hackathons/RNA_mapping/blob/master/images/RNAmappermatchup.png)
 
 * Do you want to learn how to align RNA-sequences to a reference genome? 
 
