@@ -19,3 +19,5 @@ Please click "[1. Goals and Audience](https://github.com/DCGenomics/ngs_educatio
 - Allison Dennis
 - Ian Misner
 - Frederick J Tan
+
+Special thanks to Matt Lesko!
